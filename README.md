@@ -1,12 +1,12 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=BDBDC8&height=150&section=header" />
 
 # Yujin Choi
-## Tech Stack
-수정중...
+## 🛠️ Tech Stack
+[![My Skills](https://skillicons.dev/icons?i=java,py,spring,flask,postgres,firebase,docker,nginx,gcp,pytorch,opencv,git,notion,postman)](https://skillicons.dev)
 ## Education & Lab Experience
 🎓 **Education** 
 - 상명대학교 소프트웨어학과 학사 (2020.3 ~ 2024.8)  
-- 상명대학교 소프트웨어학과 석사 (2024.9 ~ 2025.8 휴학/중퇴 예정)
+- 상명대학교 소프트웨어학과 석사 (2024.9 ~ 2025.8, 2026.03 중퇴)
 
 🔬 **Lab Experience**
 - 상명대학교 소프트웨어학과 Pervasive Intelligence Lab
